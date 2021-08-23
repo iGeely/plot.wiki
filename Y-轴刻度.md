@@ -22,3 +22,6 @@ axisLabel:{
          showMinLabel:false //不显示最小刻度线值
          showMaxLabel:false //不显示最大刻度线值
 },
+
+更多设置：
+https://blog.csdn.net/qq_44774831/article/details/117767159
